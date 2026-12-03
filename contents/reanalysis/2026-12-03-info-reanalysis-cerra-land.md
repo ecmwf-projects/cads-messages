@@ -1,0 +1,7 @@
+---
+date: 2026-12-03T00:00:00Z
+severity: info
+entries: reanalysis-cerra-land
+live: false
+---
+**New Version option.** The data for May 2021 – July 2025 were produced again to correct errors found in the original data. The re-run is now available as **Version 2** in the download form (`"version": "2"` in API requests). Version 1, the original data, is the default, so existing scripts keep returning the same data as before. The volumetric wilting point and volumetric transpiration stress onset are not available in Version 2.
