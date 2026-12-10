@@ -2,7 +2,7 @@
 date: 2026-11-26T00:00:00Z
 severity: warning
 entries: cems-glofas-forecast
-live: true
+live: false
 ---
 On 10 December 2026, with the release of GloFAS v5, this dataset will be updated and the download form will change, including new options (e.g. "Timespan"), renamed variables (e.g. "River discharge in the last 24 hours" becomes "Average river discharge in the last 24 hours"), GloFAS v5 availability alongside v4, a new forcing key (`ecmwf-ifs` or `ecmwf-aifs`) and a new product type ("AIFS single forecast").
 
